@@ -3,11 +3,11 @@ import React from 'react'
 function TransactionList({transactions}) {
   return (
     <>
-        <ul>
+        <ul className='list-none container mx-auto'>
             {transactions.map((transaction)=>{
-                <li className={transaction.amount > 0 ? "bg-green-100" : "bg-red-100"}>
+                <li className={` p-2 mt-2  ${transaction.amount > 0 ? "bg-green-500 text-white" : "bg-red-500 text-black"}`}>
                     {transaction.text}
-                    <span>{transaction.amount}</span>
+                    <span className='float-right'>{transaction.amount}</span>
                 </li>
             })
 
