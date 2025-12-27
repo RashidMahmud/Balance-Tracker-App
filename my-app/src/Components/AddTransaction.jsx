@@ -12,4 +12,4 @@ function AddTransaction() {
   )
 }
 
-export default AddTransaction
+export default AddTransaction;

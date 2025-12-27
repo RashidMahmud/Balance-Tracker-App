@@ -17,4 +17,4 @@ function TransactionList({transactions}) {
   )
 }
 
-export default TransactionList
+export default TransactionList;
